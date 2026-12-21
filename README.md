@@ -17,14 +17,16 @@ A simple and responsive Weather App built using React.js.
 - OpenWeatherMap API
 - CSS
 
-## Run Locally
+## How to Run
 
-1. Clone the repository.
-2. Install dependencies using `npm install`.
-3. Create a `.env` file in the project root.
+1. Clone this repository.
+2. Run `npm install`.
+3. Create a `.env` file in the project folder.
 4. Add your API key:
 
    `REACT_APP_WEATHER_API_KEY=your_api_key`
 
-5. Start the project using `npm start`.
+5. Run `npm start`.
 
+## Author
+Godwin Ananshia
